@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Last Updated: 2026-12-17 14:44 UTC
+# Last Updated: 2026-12-17 19:28 UTC
 
 #EXTINF:-1 tvg-chno="1" tvg-id="stream_1" tvg-name="[Live Event] Portland Trail Blazers vs Indiana Pacers Stream 1 (SHOPP)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",[Live Event] Portland Trail Blazers vs Indiana Pacers Stream 1 (SHOPP)
 https://iptvstream.dlhd.net/nba1a/index.m3u8|referer=https://xyzstreams.st/|origin=https://xyzstreams.st|user-agent=Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F138.0.0.0%20Mobile%20Safari%2F537.36
@@ -55,9 +55,15 @@ https://iptvstream.dlhd.net/nhl6a/index.m3u8|referer=https://xyzstreams.st/|orig
 #EXTINF:-1 tvg-chno="18" tvg-id="stream_2" tvg-name="[Live Event] Toronto Maple Leafs vs New Jersey Devils Stream 2 (SHOPP)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",[Live Event] Toronto Maple Leafs vs New Jersey Devils Stream 2 (SHOPP)
 https://iptvstream.dlhd.net/nhl6h/index.m3u8|referer=https://xyzstreams.st/|origin=https://xyzstreams.st|user-agent=Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F138.0.0.0%20Mobile%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="19" tvg-id="stream_1" tvg-name="[Live Event] Carolina Hurricanes vs Utah Mammoth Stream 1 (SHOPP)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",[Live Event] Carolina Hurricanes vs Utah Mammoth Stream 1 (SHOPP)
+#EXTINF:-1 tvg-chno="19" tvg-id="stream_1" tvg-name="[Live Event] Dallas Stars vs Edmonton Oilers Stream 1 (SHOPP)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",[Live Event] Dallas Stars vs Edmonton Oilers Stream 1 (SHOPP)
+https://iptvstream.dlhd.net/nhl7a/index.m3u8|referer=https://xyzstreams.st/|origin=https://xyzstreams.st|user-agent=Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F138.0.0.0%20Mobile%20Safari%2F537.36
+
+#EXTINF:-1 tvg-chno="20" tvg-id="stream_2" tvg-name="[Live Event] Dallas Stars vs Edmonton Oilers Stream 2 (SHOPP)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",[Live Event] Dallas Stars vs Edmonton Oilers Stream 2 (SHOPP)
+https://iptvstream.dlhd.net/nhl7h/index.m3u8|referer=https://xyzstreams.st/|origin=https://xyzstreams.st|user-agent=Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F138.0.0.0%20Mobile%20Safari%2F537.36
+
+#EXTINF:-1 tvg-chno="21" tvg-id="stream_1" tvg-name="[Live Event] Carolina Hurricanes vs Utah Mammoth Stream 1 (SHOPP)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",[Live Event] Carolina Hurricanes vs Utah Mammoth Stream 1 (SHOPP)
 https://iptvstream.dlhd.net/nhl8a/index.m3u8|referer=https://xyzstreams.st/|origin=https://xyzstreams.st|user-agent=Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F138.0.0.0%20Mobile%20Safari%2F537.36
 
-#EXTINF:-1 tvg-chno="20" tvg-id="stream_2" tvg-name="[Live Event] Carolina Hurricanes vs Utah Mammoth Stream 2 (SHOPP)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",[Live Event] Carolina Hurricanes vs Utah Mammoth Stream 2 (SHOPP)
+#EXTINF:-1 tvg-chno="22" tvg-id="stream_2" tvg-name="[Live Event] Carolina Hurricanes vs Utah Mammoth Stream 2 (SHOPP)" tvg-logo="https://files.catbox.moe/8kqv9g.png" group-title="Live Events",[Live Event] Carolina Hurricanes vs Utah Mammoth Stream 2 (SHOPP)
 https://iptvstream.dlhd.net/nhl8h/index.m3u8|referer=https://xyzstreams.st/|origin=https://xyzstreams.st|user-agent=Mozilla%2F5.0%20%28Linux%3B%20Android%2010%3B%20K%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F138.0.0.0%20Mobile%20Safari%2F537.36
 
